@@ -69,7 +69,7 @@ debug_logging = false
 
 # 克隆仓库
 git clone https://github.com/AionJuly/SlashBlade-FTBQ.git
-cd 你的仓库名
+cd SlashBlade-FTBQ
 
 # 使用 Gradle 构建
 ./gradlew build
