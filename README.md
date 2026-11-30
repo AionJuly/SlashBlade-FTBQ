@@ -1,8 +1,7 @@
 # 拔刀剑 FTB 任务附属 / SlashBlade FTB Quests Addon
-https://img.shields.io/badge/License-MIT-yellow.svg
-https://img.shields.io/badge/Minecraft-1.21.1-green.svg
-https://img.shields.io/badge/NeoForge-21.1.0%2B-orange.svg
-https://modrinth.com/mod/slashblade-ftbq
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-green.svg)](https://minecraft.net)
+[![NeoForge](https://img.shields.io/badge/NeoForge-21.1.0%2B-orange.svg)](https://neoforged.net/)
 
 # ⚠️ 非官方附属
 本项目不是 SlashBlade: Resharped 或 FTB Quests 的官方项目，也未获得其官方背书。
